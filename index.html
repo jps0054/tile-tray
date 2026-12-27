@@ -24,6 +24,8 @@ h1,h2,.btn,.disp{font-family:var(--disp),system-ui;font-weight:var(--dw,400);lin
 .big{font-size:52px;line-height:1}
 @media(max-height:520px){.scr{gap:10px;padding-top:calc(8px + var(--t));padding-bottom:calc(8px + var(--b))}.btn{font-size:19px;min-height:46px;padding:9px 20px}#title h1{font-size:54px}.card{padding:14px 20px;gap:9px}.card h2{font-size:26px}.seg button{min-height:40px}}
 @media(prefers-reduced-motion:reduce){#say.go{animation:say2 1.3s}@keyframes say2{0%,80%{opacity:1}100%{opacity:0}}}
+#tip{position:absolute;left:50%;bottom:calc(74px + var(--b));transform:translateX(-50%);z-index:950;pointer-events:none;background:var(--ink);color:var(--paper);border-radius:22px;padding:11px 20px;font-size:18px;text-align:center;width:max-content;max-width:min(86vw,460px);box-shadow:0 4px 14px rgba(0,0,0,.3);animation:tip 6s both}@keyframes tip{0%,100%{opacity:0}6%,90%{opacity:1}}
+.tb1{position:absolute;bottom:calc(20px + var(--b));width:clamp(84px,17vmin,124px);aspect-ratio:1;border-radius:50%;background:rgba(20,24,40,.42);border:3px solid rgba(255,255,255,.75);color:#fff;font:var(--dw) clamp(19px,3.4vmin,25px)/1 var(--disp);display:grid;place-items:center;touch-action:none}.tb1.on{background:rgba(20,24,40,.75);transform:scale(.94)}.tb1 svg{width:44%;fill:#fff}
 :root{--disp:"Gloock";--dw:400;--bg:#efe4d0}:root{--ink:#23364a;--paper:#fffaf0;--acc:#b8402a;--on:#fffaf0;--edge:#742414;--veil:rgba(35,54,74,.45)}
 #title{align-items:flex-start;padding-left:calc(7vw + var(--l));background:linear-gradient(90deg,#efe4d0 42%,rgba(239,228,208,0) 78%)}#title p{max-width:30ch}
 .sco{position:absolute;color:#23364a}.sco b{display:block;font:400 66px/1 var(--disp)}
